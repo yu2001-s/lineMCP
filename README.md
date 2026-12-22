@@ -210,3 +210,7 @@ ssh -t linebox 'systemctl --user stop line-mcp && cd ~/lineMCP/server && npm run
 **Revoke everything at once**: remove the "Android" secondary device in LINE on the phone (Settings → Account → Devices), or `systemctl --user stop line-mcp` on the server.
 
 **Rotate the owner passphrase**: generate a new one, store it in the keychain, and `npx wrangler secret put OWNER_PASSPHRASE_SHA256` with its SHA-256 hex.
+
+## License
+
+MIT + NO CLAUDE License (MITNC-1.0). See [LICENSE](LICENSE).
